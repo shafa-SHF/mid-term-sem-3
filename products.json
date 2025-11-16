@@ -1,0 +1,74 @@
+ [
+  {
+    "id": 101,
+    "name": "Organic Cotton Cloud Bodysuit",
+    "price": 19.99,
+    "description": "Our softest, gentlest bodysuit made from 100% GOTS certified organic cotton. Designed with a wide neck for easy changes and nickel-free snap buttons. Perfect for sensitive newborn skin.",
+    "imageUrl": "/images/baby bodysuit.jpeg",
+    "availableSizes": ["0-3M", "3-6M", "6-9M"],
+    "availableColors": ["Pink Star", "Mint Stripe", "Sky Blue"]
+  },
+  {
+    "id": 102,
+    "name": "Premium Absorbent Diaper Pack",
+    "price": 34.50,
+    "description": "A pack of 200 premium absorbent diapers made with plant-based materials and zero harsh chemicals. Features wetness indicators and flexible leak-proof barriers.",
+    "imageUrl": "/images/diaper.jpeg",
+    "availableSizes": ["Newborn (N)", "Size 1", "Size 2"],
+    "availableColors": ["White", "Natural"]
+  },
+  {
+    "id": 103,
+    "name": "Hypoallergenic Baby Wipes (100ct)",
+    "price": 11.00,
+    "description": "Thick, soft, and gentle wipes formulated for sensitive skin. Contains 99% purified water and plant extracts. Free from alcohol, parabens, and fragrances.",
+    "imageUrl": "/images/baby wipes.jpeg",
+    "availableSizes": ["100 Count (Single)", "300 Count (3-Pack)"],
+    "availableColors": ["White"]
+  },
+  {
+    "id": 104,
+    "name": "Anti-Colic Feeding Bottle Set",
+    "price": 28.00,
+    "description": "A set of three 9oz bottles featuring our patented anti-colic valve system designed to reduce air intake, gas, and reflux. BPA-free and easy to clean.",
+    "imageUrl": "/images/baby bottle.jpeg",
+    "availableSizes": ["Standard (9oz)", "Large (11oz)"],
+    "availableColors": ["Clear", "Light Pink", "Ocean Teal"]
+  },
+  {
+    "id": 105,
+    "name": "Soft Muslin Swaddle Blanket",
+    "price": 14.99,
+    "description": "Extra-large (47x47 in) muslin swaddle made from breathable bamboo and cotton blend. Perfect for swaddling, nursing cover, or stroller shade. Gets softer with every wash.",
+    "imageUrl": "/images/swaddle.jpeg",
+    "availableSizes": ["One Size"],
+    "availableColors": ["Lavender", "Gray Cloud", "Yellow Sun"]
+  },
+  {
+    "id": 106,
+    "name": "Natural Wood Sensory Rattle Toy",
+    "price": 12.50,
+    "description": "Handmade wooden rattle toy featuring smooth edges and interlocking rings. Perfect for small hands and teething relief. Sealed with organic beeswax—100% safe and non-toxic.",
+    "imageUrl": "/images/rattle toy.jpeg",
+    "availableSizes": ["Small"],
+    "availableColors": ["Natural Wood"]
+  },
+  {
+    "id": 107,
+    "name": "Gentle Baby Wash & Shampoo",
+    "price": 9.95,
+    "description": "Tear-free, head-to-toe wash enriched with soothing calendula. Formulated to be gentle enough for daily use on delicate skin and hair. Hypoallergenic and dermatologist tested.",
+    "imageUrl": "/images/baby wash.jpeg",
+    "availableSizes": ["8 oz", "16 oz"],
+    "availableColors": ["White"]
+  },
+  {
+    "id": 108,
+    "name": "Wooden Rainbow Stacker Toy",
+    "price": 15.99,
+    "description": "A classic stacking toy made from sustainably sourced beech wood and non-toxic, water-based paints. Promotes fine motor skills and color recognition in infants 6 months and up.",
+    "imageUrl": "/images/rainbow stacker.jpeg",
+    "availableSizes": ["Small", "Large"],
+    "availableColors": ["Classic Rainbow", "Pastel"]
+  }
+]
